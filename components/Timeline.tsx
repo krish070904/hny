@@ -257,7 +257,7 @@ export default function Timeline() {
                             And the adventure continues... 💕
                         </p>
                         <p className="text-xl text-gray-300 mt-4">
-                            From irritating strangers to irritating each other for life! 🚀
+                            From irritating strangers to irritating each other for life! hope your mom will take care of this website ahead and code it better🚀
                         </p>
                     </div>
                 </div>
