@@ -7,6 +7,8 @@ import LoveGame from '@/components/LoveGame'
 import NewYearWish from '@/components/NewYearWish'
 import FloatingHearts from '@/components/FloatingHearts'
 import Scene3D from '@/components/Scene3D'
+import MemoryWall from '@/components/MemoryWall'
+import Questions2027 from '@/components/Questions2027'
 
 export default function Home() {
     const [showFireworks, setShowFireworks] = useState(false)
@@ -35,8 +37,14 @@ export default function Home() {
                 {/* Timeline Section */}
                 <Timeline />
 
+                {/* 2026 Memory Wall */}
+                <MemoryWall />
+
                 {/* Love Game Section */}
                 <LoveGame />
+
+                {/* 2027 Wishes & Questions */}
+                <Questions2027 />
 
                 {/* New Year Wishes */}
                 <NewYearWish showFireworks={showFireworks} />

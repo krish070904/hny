@@ -3,8 +3,9 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import Image from 'next/image'
+import { events2026, TimelineEvent } from './events2026'
 
-const timelineEvents = [
+const baseEvents: TimelineEvent[] = [
     {
         year: '2022',
         title: 'The Beginning 🌟',
@@ -127,6 +128,8 @@ const timelineEvents = [
         color: 'from-yellow-500 to-amber-500'
     }
 ]
+
+const timelineEvents: TimelineEvent[] = [...baseEvents, ...events2026]
 
 export default function Timeline() {
     const containerRef = useRef<HTMLDivElement>(null)

@@ -4,7 +4,17 @@ import { motion } from 'framer-motion'
 import { useState, useEffect } from 'react'
 import Image from 'next/image'
 
-const loveQuestions = [
+type Q = {
+    question: string
+    options: string[]
+    correct: number
+    funnyResponse: string
+    wrongResponse?: string
+    images?: string[]
+    isImageQuestion?: boolean
+}
+
+const baseQuestions: Q[] = [
     {
         question: "What's my superpower?",
         options: ["Making you laugh 😂", "Being incredibly humble 😎", "Eating pizza 🍕", "All of the above ✨"],
@@ -41,6 +51,39 @@ const loveQuestions = [
         ],
         isImageQuestion: true
     }
+]
+
+const questions2026: Q[] = [
+    {
+        question: "What did mom do in 2026? 💼",
+        options: ["Slayed her new job 💅", "Took a long nap 😴", "Ran away to Mars 🚀", "Just vibes ✨"],
+        correct: 0,
+        funnyResponse: "Slayed it! Boss lady energy all year! 👑"
+    },
+    {
+        question: "What happened to dad by the end of 2026? 🎉",
+        options: ["He got a job! 🥳", "He became a monk 🧘", "He won the lottery 🎰", "Still hunting 🕵️"],
+        correct: 0,
+        funnyResponse: "Yes! The struggle finally paid off! 💪"
+    },
+    {
+        question: "What did we both get by the end of 2026? 💪",
+        options: ["Super bulky 😎", "Super lean 🥗", "Super tall 📏", "Super sleepy 😪"],
+        correct: 0,
+        funnyResponse: "Bulky and proud! (And dad definitely did not notice anything about mom 🙈)"
+    },
+    {
+        question: "What were we planning for the future? 💍",
+        options: ["Opening a bakery 🥐", "Getting married! 💒", "Moving to the moon 🌙", "Adopting 10 cats 🐱"],
+        correct: 1,
+        funnyResponse: "Wedding bells are on the horizon! 🔔💕"
+    }
+]
+
+const loveQuestions: Q[] = [
+    ...baseQuestions.slice(0, -1),
+    ...questions2026,
+    baseQuestions[baseQuestions.length - 1]
 ]
 
 export default function LoveGame() {

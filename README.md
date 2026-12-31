@@ -1,4 +1,4 @@
-# Happy New Year 2026! 💖
+# Happy New Year 2027! 💖
 
 An interactive love story website built with Next.js.
 
@@ -20,4 +20,4 @@ npm start
 
 ---
 
-Made with ❤️ for New Year 2026! 🎊
+Made with ❤️ for New Year 2027! 🎊

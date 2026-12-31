@@ -76,7 +76,7 @@ export default function NewYearWish({ showFireworks }: NewYearWishProps) {
                     className="mb-12"
                 >
                     <h2 className="text-7xl md:text-9xl font-bold gradient-text font-['Pacifico'] mb-6 pulse-heart">
-                        Happy New Year 2026! 🎆
+                        Happy New Year 2027! 🎆
                     </h2>
                     <p className="text-3xl md:text-4xl text-white mb-4">
                         To My Beautiful Girlfriend 💖
@@ -98,7 +98,7 @@ export default function NewYearWish({ showFireworks }: NewYearWishProps) {
                             transition={{ delay: 0.7 }}
                             viewport={{ once: true }}
                         >
-                            🌟 As we step into 2026, I want you to know that you're the best thing that ever happened to me!
+                            🌟 As we step into 2027, I want you to know that you're the best thing that ever happened to me!
                         </motion.p>
 
                         <motion.p
@@ -134,7 +134,7 @@ export default function NewYearWish({ showFireworks }: NewYearWishProps) {
                             transition={{ delay: 1.5 }}
                             viewport={{ once: true }}
                         >
-                            🚀 May 2026 be filled with love, success, good health, and unlimited WiFi! (Priorities, right? 📱)
+                            🚀 May 2027 be filled with love, success, good health, and unlimited WiFi! (Priorities, right? 📱)
                         </motion.p>
                     </div>
                 </motion.div>
@@ -161,7 +161,7 @@ export default function NewYearWish({ showFireworks }: NewYearWishProps) {
                             to truly connect with someone, to build something real and lasting.
                         </p>
                         <p className="text-lg md:text-xl text-gray-200 leading-relaxed mb-6">
-                            I look forward to 2026 with you by my side—to the quiet mornings, the shared dreams, the challenges we'll face together,
+                            I look forward to 2027 with you by my side—to the quiet mornings, the shared dreams, the challenges we'll face together,
                             and the countless moments that will become our story. You inspire me to be better, to love deeper, and to cherish
                             every day we have together.
                         </p>
@@ -191,7 +191,7 @@ export default function NewYearWish({ showFireworks }: NewYearWishProps) {
                         Cheers to Us! 🥂
                     </p>
                     <p className="text-2xl text-pink-300">
-                        Here's to 2026 and forever! 💖✨
+                        Here's to 2027 and forever! 💖✨
                     </p>
                     <div className="text-6xl mt-6 animate-bounce">
                         🎉🎊🎆
